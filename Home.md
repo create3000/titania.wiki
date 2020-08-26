@@ -7,7 +7,16 @@ Titania has all the tools needed to create stunning X3D scenes running fine in X
 
 If you ever get in trouble, please [file a bug](https://github.com/create3000/titania/issues).
 
-Install Titania via Flathub (recommended)
+Install Titania via Snap Store
+==============================
+
+Titania is now listed in the [Snap Store](https://snapcraft.io/titania) and can be installed from there for all major Linux distributions, just paste the following lines into a terminal to **install** Titania:
+
+```sh
+sudo snap install titania
+```
+
+Install Titania via Flathub
 =========================================
 
 [Flathub](https://flathub.org/apps/details/de.create3000.titania) is the home of hundreds of apps which can be easily installed on any Linux distribution. Titania is also now hosted on Flathub and can be installed easily from there.
@@ -19,15 +28,6 @@ Debian/Ubuntu users can install *gnome-software-plugin-flatpak* to get informed 
 
 ```sh
 sudo apt-get install gnome-software-plugin-flatpak
-```
-
-Install Titania via Snap Store
-==============================
-
-Titania is now listed in the [Snap Store](https://snapcraft.io/titania) and can be installed from there for all major Linux distributions, just paste the following lines into a terminal to **install** Titania:
-
-```sh
-sudo snap install titania
 ```
 
 System Requirements
