@@ -3,7 +3,7 @@ Download Titania
 
 Titania X3D Editor is the very best that CREATE3000 has to offer for professional X3D authors. Titania has everything you need to create dynamic web graphics quickly and easily.
 
-Titania has all the tools needed to create stunning X3D scenes running fine in X\_ITE. The result is that Titania X3D Editor can tackle any project you throw at it with ease.
+Titania has all the tools needed to create stunning X3D scenes running fine in [X\_ITE](https://github.com/create3000/x_ite/wiki). The result is that Titania X3D Editor can tackle any project you throw at it with ease.
 
 If you ever get in trouble, please [file a bug](https://github.com/create3000/titania/issues).
 
@@ -52,6 +52,6 @@ Bugs
 
 [Report an issue here! ](https://github.com/create3000/titania/issues)
 
-Making good bug reports is a great way to help increase the software quality of <span class="caps">Titania</span>. A good bug report provides unambiguous step-by-step instructions on how to reproduce the bug, what result is expected, and what the actual result is. Good bug reports make it easy for the developers to reproduce and fix the bug.
+Making good bug reports is a great way to help increase the software quality of Titania. A good bug report provides unambiguous step-by-step instructions on how to reproduce the bug, what result is expected, and what the actual result is. Good bug reports make it easy for the developers to reproduce and fix the bug.
 
 Related to bug reports are enhancement requests. An enhancement request should be discussed on the issue tracker and marked as that.
