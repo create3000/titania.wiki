@@ -38,29 +38,6 @@ System Requirements
 - A modern graphics card
 - Official graphics card driver from NVIDIA or ATI if possible
 
-Install Graphics Card Drivers
-=============================
-
-You want the best performance from your device you are going to want to install graphics drivers. These will make Titania run smoothly and let you get the best frame-rates.
-
-Ubuntu supports most graphics hardware out of the box using free, open-source drivers. These are getting better all the time.
-
-Vertex Theme for Gtk
-====================
-
-We often use a dark Gtk theme for Titania on our screenshots. The Vertex theme is a theme for GTK 3, GTK 2, Gnome-Shell and Cinnamon. It supports GTK 3 and GTK 2 based desktop environments like Gnome, Cinnamon, Mate, XFCE, Budgie, Pantheon, etc. Themes for the Browsers Chrome/Chromium and Firefox are included, too.
-
-The theme comes with three variants to choose from. The default variant with dark header-bars, a light variant, and a dark variant.
-
-[Download Vertex Themes](http://media.create3000.de/vertex/VertexThemes.zip)
-
-Installation
-------------
-
-To install the Gtk Vertex theme just unpack the ZIP file and put the three folders into your home directory's *.themes* directory. If the directory doesn't exists create it. To activate one of the three Vertex variants install gnome-tweak-tool and select a theme.
-
-The Vertex theme is developed by horst2180 and hosted on [GitHub](https://github.com/horst3180/vertex-theme).
-
 Source Code
 ===========
 
