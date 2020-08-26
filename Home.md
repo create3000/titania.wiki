@@ -10,7 +10,7 @@ If you ever get in trouble, please [file a bug](https://github.com/create3000/ti
 Install Titania via Snap Store
 ==============================
 
-Titania is now listed in the [Snap Store](https://snapcraft.io/titania) and can be installed from there for all major Linux distributions, just paste the following lines into a terminal to **install** Titania:
+Titania is now listed in the [Snap Store](https://snapcraft.io/titania) and can be installed from there for all major Linux distributions, open the Software Manager and search for 'Titania', or just paste the following lines into a terminal to **install** Titania:
 
 ```sh
 sudo snap install titania
