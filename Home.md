@@ -12,7 +12,7 @@ Install Titania via Snap Store
 
 Titania is now listed in the [Snap Store](https://snapcraft.io/titania) and can be installed from there for all major Linux distributions, just paste the following lines into a terminal to **install** Titania:
 
-```bash
+```sh
 sudo snap install titania
 ```
 
@@ -26,7 +26,7 @@ FlatPak Extension
 
 Debian/Ubuntu users can install *gnome-software-plugin-flatpak* to get informed when a new Titania FlatPak is released. Simply run:
 
-```bash
+```sh
 sudo apt-get install gnome-software-plugin-flatpak
 ```
 
