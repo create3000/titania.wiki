@@ -19,7 +19,7 @@ sudo snap install titania
 Install Titania via Flathub
 =========================================
 
-[Flathub](https://flathub.org/apps/details/de.create3000.titania) is the home of hundreds of apps which can be easily installed on any Linux distribution. Titania is also now hosted on Flathub and can be installed easily from there.
+Flathub is the home of hundreds of apps which can be easily installed on any Linux distribution. Titania is also now [hosted on Flathub](https://flathub.org/apps/details/de.create3000.titania) and can be installed easily from there.
 
 FlatPak Extension
 -----------------
