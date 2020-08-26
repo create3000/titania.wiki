@@ -1,3 +1,3 @@
 **Titania X3D Editor**
 
-* [Download Titania](https://github.com/create3000/titania/wiki)
+* [Installation Instructions](https://github.com/create3000/titania/wiki)
