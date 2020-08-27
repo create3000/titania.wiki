@@ -7,5 +7,6 @@ Ease On Out!
   * [A Quick Look at the User Interface](https://github.com/create3000/titania/wiki/A-Quick-Look-at-the-User-Interface)
   * [How to Navigate in a Scene](https://github.com/create3000/titania/wiki/How-to-Navigate-in-a-Scene)
   * [Using the Outline Editor](https://github.com/create3000/titania/wiki/Using-the-Outline-Editor)
+  * [Creating Group Hierarchies](https://github.com/create3000/titania/wiki/Creating-Group-Hierarchies)
   * [Animating Objects](https://github.com/create3000/titania/wiki/Animating-Objects)
   * [Using the Script Editor](https://github.com/create3000/titania/wiki/Using-the-Script-Editor)
