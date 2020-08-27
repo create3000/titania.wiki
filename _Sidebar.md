@@ -5,6 +5,7 @@ Ease On Out!
 * [Supported Nodes](https://github.com/create3000/titania/wiki/Supported-Nodes)
 * [Documentation](https://github.com/create3000/titania/wiki/Documentation)
   * [A Quick Look at the User Interface](https://github.com/create3000/titania/wiki/A-Quick-Look-at-the-User-Interface)
+  * [How to Navigate in a Scene](https://github.com/create3000/titania/wiki/How-to-Navigate-in-a-Scene)
   * [Using the Outline Editor](https://github.com/create3000/titania/wiki/Using-the-Outline-Editor)
   * [Animating Objects](https://github.com/create3000/titania/wiki/Animating-Objects)
   * [Using the Script Editor](https://github.com/create3000/titania/wiki/Using-the-Script-Editor)
