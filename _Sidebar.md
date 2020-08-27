@@ -21,4 +21,5 @@ Ease On Out!
   * [Using the Script Editor](https://github.com/create3000/titania/wiki/Using-the-Script-Editor)
   * [Precision Placement Panel](https://github.com/create3000/titania/wiki/Precision-Placement-Panel)
 * Advanced Usage
+  * [How to Create External Tools](https://github.com/create3000/titania/wiki/How-to-Create-External-Tools)
 
