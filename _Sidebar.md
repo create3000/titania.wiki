@@ -16,6 +16,7 @@ Ease On Out!
   * [Editing Prototypes](https://github.com/create3000/titania/wiki/Editing-Prototypes)
 * Explaining the Editors
   * [Paint a Single or More Polygons](https://github.com/create3000/titania/wiki/Paint-a-Single-or-More-Polygons)
+  * [Accurately Map Textures](https://github.com/create3000/titania/wiki/Accurately-Map-Textures)
   * [Animating Objects](https://github.com/create3000/titania/wiki/Animating-Objects)
   * [Using the Script Editor](https://github.com/create3000/titania/wiki/Using-the-Script-Editor)
 * Advanced Usage
