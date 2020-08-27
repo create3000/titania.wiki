@@ -173,7 +173,7 @@ External Tools Editor
 Version 4.0.3
 =============
 
-If you create scenes for a web page your X3DCanvas tag has probably a fixed size but the Titania browser main widget not, now the browser size can be specified. Under *Layout &gt; Browser Size* there is a new menu item, if when clicked a small window appears where the browser ratio can be specified. This feature can be toggled on/off. Second there is now a new node [BlendMode](http://create3000.de/users-guide/components/x_ite/blendmode/) where the WebGL blend modes can be specified for a node. The node is a X3DAppeareanceChild node and can be assigned to the corresponding Appearance field *blendMode*.
+If you create scenes for a web page your X3DCanvas tag has probably a fixed size but the Titania browser main widget not, now the browser size can be specified. Under *Layout &gt; Browser Size* there is a new menu item, if when clicked a small window appears where the browser ratio can be specified. This feature can be toggled on/off. Second there is now a new node BlendMode where the WebGL blend modes can be specified for a node. The node is a X3DAppeareanceChild node and can be assigned to the corresponding Appearance field *blendMode*.
 
 ![remove-proto-menu-item](https://create3000.github.io/titania/images/browser-size.png)
 
