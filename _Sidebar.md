@@ -9,6 +9,7 @@ Ease On Out!
   * [Using the Outline Editor](https://github.com/create3000/titania/wiki/Using-the-Outline-Editor)
   * [Selecting and Grouping Objects](https://github.com/create3000/titania/wiki/Selecting-and-Grouping-Objects)
   * [Creating Group Hierarchies](https://github.com/create3000/titania/wiki/Creating-Group-Hierarchies)
+  * [Importing 3D Objects and other Media](https://github.com/create3000/titania/wiki/Importing-3D-Objects-and-other-Media)
   * [Imported and Exported Nodes](https://github.com/create3000/titania/wiki/Imported-and-Exported-Nodes)
   * [Animating Objects](https://github.com/create3000/titania/wiki/Animating-Objects)
   * [Using the Script Editor](https://github.com/create3000/titania/wiki/Using-the-Script-Editor)
