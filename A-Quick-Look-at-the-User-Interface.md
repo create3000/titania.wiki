@@ -136,7 +136,7 @@ Dashboard
 
 ![hierarchy up](http://www.create3000.de/wp-content/uploads/2017/08/hierarchy-up.png)**Select parent:** Selects the immediate parent of the current selection.
 
-![hierarchy down](http://www.create3000.de/wp-content/uploads/2017/08/hierarchy-down.png)**Select child:** selects the next lower child objects within the selected &lt;link 67 - internal-link "Opens internal link in current window"&gt;group in the hierarchy.&lt;/link&gt;
+![hierarchy down](http://www.create3000.de/wp-content/uploads/2017/08/hierarchy-down.png)**Select child:** selects the next lower child objects within the selected group in the hierarchy.
 
 ![navigation button](http://www.create3000.de/wp-content/uploads/2017/08/navigation-button.png)**Viewer type menu:** select available viewers here.
 
