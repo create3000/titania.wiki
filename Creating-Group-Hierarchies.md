@@ -80,4 +80,4 @@ When you create an animation, use the Select Parent and Select Child buttons (no
 
 ![foot-shin-thigh ](https://create3000.github.io/titania/images/earth-2.png)
 
-*Select Parent* to set the Earth's rotation around the Sun. (Press *Ctrl* and drag a green ball to move the center of rotation away from the parent''s manipulator.) (not yet implemented) You can double click the center to pin it to it's current location. The center point is then colored red. You can then move the object but the center stays at its current location. Double click the center again to release.
+*Select Parent* to set the Earth's rotation around the Sun. (Drag the yellow ball to move the center of rotation away from the parent''s manipulator.) You can double click the center to pin it to it's current location. The center point is then colored red. You can then move the object but the center stays at its current location. Double click the center again to release.
