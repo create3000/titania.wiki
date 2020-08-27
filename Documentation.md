@@ -1,7 +1,7 @@
 About Titania
 =============
 
-Use Titania to create standard compliant X3D/VRML worlds for publishing on the World Wide Web and for creating stand alone applications. Titania fully supports the Moving Worlds specification for VRML 2.0 and [many, many parts](http://create3000.de/titania/documentation/supported-nodes/) of the X3D specification.
+Use Titania to create standard compliant X3D/VRML worlds for publishing on the World Wide Web and for creating stand alone applications. Titania fully supports the Moving Worlds specification for VRML 2.0 and [many, many parts](https://github.com/create3000/titania/wiki/Supported-Nodes) of the X3D specification.
 
 Titania aims to provides you with powerful tools to compose complex objects and create exciting, animated and interactive worlds. Use existing 3D modeling programs like Blender or Maya to create polygonal or NURBS objects that can easily imported into Titania and then arranged and made interactive. Use X\_ITE to publish your content to the Internet.
 
