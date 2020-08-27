@@ -13,6 +13,7 @@ Ease On Out!
   * [Imported and Exported Nodes](https://github.com/create3000/titania/wiki/Imported-and-Exported-Nodes)
   * [Cloning Objects](https://github.com/create3000/titania/wiki/Cloning-Objects)
   * [Creating Routes Between Fields](https://github.com/create3000/titania/wiki/Creating-Routes-Between-Fields)
+  * [Editing Prototypes](https://github.com/create3000/titania/wiki/Editing-Prototypes)
 * Explaining the Editors
   * [Animating Objects](https://github.com/create3000/titania/wiki/Animating-Objects)
   * [Using the Script Editor](https://github.com/create3000/titania/wiki/Using-the-Script-Editor)
