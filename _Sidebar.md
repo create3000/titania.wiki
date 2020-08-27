@@ -22,4 +22,4 @@ Ease On Out!
   * [Precision Placement Panel](https://github.com/create3000/titania/wiki/Precision-Placement-Panel)
 * Advanced Usage
   * [How to Create External Tools](https://github.com/create3000/titania/wiki/How-to-Create-External-Tools)
-
+  * [Titania as Terminal Command](https://github.com/create3000/titania/wiki/Titania-as-Terminal-Command)
