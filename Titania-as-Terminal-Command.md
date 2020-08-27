@@ -122,7 +122,7 @@ Converts input.3ds''s contents and saves the output in output.x3dj.
 Copyright
 =========
 
-Copyright © 2010 Holger Seelig &lt;holger.seelig@yahoo.de&gt;.
+Copyright © 2010 Holger Seelig holger.seelig@gmail.com.
 
 License GPLv3+:  
 GNU GPL version 3 or later <http://gnu.org/licenses/gpl.html>. This is free software: you are free to change and redistribute it. There is NO WARRANTY, to the extent permitted by law.
