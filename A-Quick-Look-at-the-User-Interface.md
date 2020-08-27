@@ -128,25 +128,25 @@ Help
 Dashboard
 =========
 
-![hand](http://www.create3000.de/wp-content/uploads/2017/08/hand.png)**Examine:** navigate in the scene as if in browser mode.
+![hand](https://create3000.github.io/titania/images/hand.png)**Examine:** navigate in the scene as if in browser mode.
 
-![arrow](http://www.create3000.de/wp-content/uploads/2017/08/arrow.png)**Select:** manipulate and edit objects.
+![arrow](https://create3000.github.io/titania/images/arrow.png)**Select:** manipulate and edit objects.
 
-![media play](http://www.create3000.de/wp-content/uploads/2017/08/media-play.png) **Toggle live mode:** enables/disables active objects; these includes objects like TimeSensor, Script nodes and key device sensor nodes.
+![media play](https://create3000.github.io/titania/images/media-play.png) **Toggle live mode:** enables/disables active objects; these includes objects like TimeSensor, Script nodes and key device sensor nodes.
 
-![hierarchy up](http://www.create3000.de/wp-content/uploads/2017/08/hierarchy-up.png)**Select parent:** Selects the immediate parent of the current selection.
+![hierarchy up](https://create3000.github.io/titania/images/hierarchy-up.png)**Select parent:** Selects the immediate parent of the current selection.
 
-![hierarchy down](http://www.create3000.de/wp-content/uploads/2017/08/hierarchy-down.png)**Select child:** selects the next lower child objects within the selected group in the hierarchy.
+![hierarchy down](https://create3000.github.io/titania/images/hierarchy-down.png)**Select child:** selects the next lower child objects within the selected group in the hierarchy.
 
-![navigation button](http://www.create3000.de/wp-content/uploads/2017/08/navigation-button.png)**Viewer type menu:** select available viewers here.
+![navigation button](https://create3000.github.io/titania/images/navigation-button.png)**Viewer type menu:** select available viewers here.
 
-![straighten](http://www.create3000.de/wp-content/uploads/2017/08/straighten.png)**Straighten camera:** click to place your view upright and level in the world.
+![straighten](https://create3000.github.io/titania/images/straighten.png)**Straighten camera:** click to place your view upright and level in the world.
 
-![look at selection](http://www.create3000.de/wp-content/uploads/2017/08/look-at-selection.png)**Look at selected objects:** click to move the camera to a position where all selected objects are visible.
+![look at selection](https://create3000.github.io/titania/images/look-at-selection.png)**Look at selected objects:** click to move the camera to a position where all selected objects are visible.
 
-![look at all](http://www.create3000.de/wp-content/uploads/2017/08/look-at-all.png)**View all:** click to move the camera to a position where all objects are visible.
+![look at all](https://create3000.github.io/titania/images/look-at-all.png)**View all:** click to move the camera to a position where all objects are visible.
 
-![look at](http://www.create3000.de/wp-content/uploads/2017/08/look-at.png)**Look At:** click and then click an object in the scene to go directly to it.
+![look at](https://create3000.github.io/titania/images/look-at.png)**Look At:** click and then click an object in the scene to go directly to it.
 
 **Note:** X3D authors can control the visibility of the dashboard.
 
@@ -185,7 +185,7 @@ Outline Editor
 
 The Outline Editor is a very powerfull editor, it lets you edit nodes and field, you can create routes and clones, manage prototypes and imported and exported nodes. Have a look at [Using the Outline Editor](http://create3000.de/titania/documentation/using-the-outline-editor/) for more information.
 
-![sidebar-outline-editor](http://www.create3000.de/wp-content/uploads/2017/08/sidebar-outline-editor.png)
+![sidebar-outline-editor](https://create3000.github.io/titania/images/sidebar-outline-editor.png)
 
 Outline Editor with Scene Graph
 
@@ -197,14 +197,14 @@ Console
 
 Displays the X3D console. In the console are errors or warnings shown when encountered in the world. The console also shows JavaScript debugging output from the »print« command.
 
-![console](http://www.create3000.de/wp-content/uploads/2017/08/console.png)
+![console](https://create3000.github.io/titania/images/console.png)
 
 Script Editor
 -------------
 
 The Script Editor allows you to create and edit scripts that run within your scene. With the Script Editor you can easily edit Script and shader source code. **Tip:** Add, remove and edit Script and shader fields in the Node Properties Editor.
 
-![script-editor-1](http://www.create3000.de/wp-content/uploads/2017/08/script-editor-1.png)
+![script-editor-1](https://create3000.github.io/titania/images/script-editor-1.png)
 
 Scripts are written in ECMAScript, a lightweight, platform-independent programming language that is very similar to JavaScript. ECMAScript provides functions that are called when events come into the script, access to fields within the script, logic to operate on the fields, and the ability to send events from the script.
 
@@ -215,7 +215,7 @@ Have a look at [Using the Script Editor](http://create3000.de/titania/documentat
 Keyframe Animation Editor
 -------------------------
 
-![keyframe-animation-editor](../../../uploads/2017/08/keyframe-animation-editor.png)
+![keyframe-animation-editor](https://create3000.github.io/titania/images/keyframe-animation-editor.png)
 
 You can easily create animation using the new Keyframe Animation Editor. Keyframes can be of type Spline, Linear or Constant and can be arranged while playing the animation. You can play the whole animation or only a selected range. Have a look at [Animating Objects](http://create3000.de/titania/users-guide/keyframe-animation-editor/) to see how the Keyframe Animation Editor works.
 
