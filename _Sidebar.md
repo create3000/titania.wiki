@@ -4,3 +4,4 @@ Ease On Out!
 * [Installation Instructions](https://github.com/create3000/titania/wiki)
 * [Supported Nodes](https://github.com/create3000/titania/wiki/Supported-Nodes)
 * [Documentation](https://github.com/create3000/titania/wiki/Documentation)
+  * [A Quick Look at the User Interface](https://github.com/create3000/titania/wiki/A-Quick-Look-at-the-User-Interface)
