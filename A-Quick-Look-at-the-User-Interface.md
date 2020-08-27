@@ -183,7 +183,7 @@ The selected material or texture appears now on your objects.
 Outline Editor
 --------------
 
-The Outline Editor is a very powerfull editor, it lets you edit nodes and field, you can create routes and clones, manage prototypes and imported and exported nodes. Have a look at [Using the Outline Editor](http://create3000.de/titania/documentation/using-the-outline-editor/) for more information.
+The Outline Editor is a very powerfull editor, it lets you edit nodes and field, you can create routes and clones, manage prototypes and imported and exported nodes. Have a look at [Using the Outline Editor](https://github.com/create3000/titania/wiki/Using-the-Outline-Editor) for more information.
 
 ![sidebar-outline-editor](https://create3000.github.io/titania/images/sidebar-outline-editor.png)
 
@@ -210,14 +210,14 @@ Scripts are written in ECMAScript, a lightweight, platform-independent programmi
 
 Shaders are written in OpenGL Shading Language (GLSL), a high-level shading language based on the syntax of the C programming language. With GLSL you can code (right up to) short programs, called shaders, which are executed on the GPU. With Shaders you are able for instance to write your own lighting model. But that's only one feature of shaders. There are thousands of other really nice possibilities: Shadows, Environment Mapping, Per-Pixel Lighting, Bump Mapping, Parallax Bump Mapping, HDR, and much more!
 
-Have a look at [Using the Script Editor](http://create3000.de/titania/documentation/script-editor/) for more information.
+Have a look at [Using the Script Editor](https://github.com/create3000/titania/wiki/Using-the-Script-Editor) for more information.
 
 Keyframe Animation Editor
 -------------------------
 
 ![keyframe-animation-editor](https://create3000.github.io/titania/images/keyframe-animation-editor.png)
 
-You can easily create animation using the new Keyframe Animation Editor. Keyframes can be of type Spline, Linear or Constant and can be arranged while playing the animation. You can play the whole animation or only a selected range. Have a look at [Animating Objects](http://create3000.de/titania/users-guide/keyframe-animation-editor/) to see how the Keyframe Animation Editor works.
+You can easily create animation using the new Keyframe Animation Editor. Keyframes can be of type Spline, Linear or Constant and can be arranged while playing the animation. You can play the whole animation or only a selected range. Have a look at [Animating Objects](https://github.com/create3000/titania/wiki/Animating-Objects) to see how the Keyframe Animation Editor works.
 
 Keyboard Shortcuts and Tricks
 =============================
