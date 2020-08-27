@@ -30,7 +30,7 @@ Supported Statements
 Supported Profiles
 ==================
 
-Titania has achieved the [X3D Immersive Profile](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/immersive.html#X3D Immersive Profile) support (which matches the VRML97 palette) verified by the X3D consortium at [web3d.org](http://www.web3d.org/#web3d.org).
+Titania has achieved the [X3D Immersive Profile](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/immersive.html) support (which matches the VRML97 palette) verified by the X3D consortium at [web3d.org](http://www.web3d.org/).
 
 Supported Components
 ====================
