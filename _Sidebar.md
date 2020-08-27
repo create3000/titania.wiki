@@ -19,5 +19,6 @@ Ease On Out!
   * [Accurately Map Textures](https://github.com/create3000/titania/wiki/Accurately-Map-Textures)
   * [Animating Objects](https://github.com/create3000/titania/wiki/Animating-Objects)
   * [Using the Script Editor](https://github.com/create3000/titania/wiki/Using-the-Script-Editor)
+  * [Precision Placement Panel](https://github.com/create3000/titania/wiki/Precision-Placement-Panel)
 * Advanced Usage
 
