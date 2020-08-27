@@ -128,25 +128,25 @@ Help
 Dashboard
 =========
 
-![hand](https://create3000.github.io/titania/images/hand.png)**Examine:** navigate in the scene as if in browser mode.
+![hand](https://create3000.github.io/titania/images/hand.png) **Examine:** navigate in the scene as if in browser mode.
 
-![arrow](https://create3000.github.io/titania/images/arrow.png)**Select:** manipulate and edit objects.
+![arrow](https://create3000.github.io/titania/images/arrow.png) **Select:** manipulate and edit objects.
 
 ![media play](https://create3000.github.io/titania/images/media-play.png) **Toggle live mode:** enables/disables active objects; these includes objects like TimeSensor, Script nodes and key device sensor nodes.
 
-![hierarchy up](https://create3000.github.io/titania/images/hierarchy-up.png)**Select parent:** Selects the immediate parent of the current selection.
+![hierarchy up](https://create3000.github.io/titania/images/hierarchy-up.png) **Select parent:** Selects the immediate parent of the current selection.
 
-![hierarchy down](https://create3000.github.io/titania/images/hierarchy-down.png)**Select child:** selects the next lower child objects within the selected group in the hierarchy.
+![hierarchy down](https://create3000.github.io/titania/images/hierarchy-down.png) **Select child:** selects the next lower child objects within the selected group in the hierarchy.
 
-![navigation button](https://create3000.github.io/titania/images/navigation-button.png)**Viewer type menu:** select available viewers here.
+![navigation button](https://create3000.github.io/titania/images/navigation-button.png) **Viewer type menu:** select available viewers here.
 
-![straighten](https://create3000.github.io/titania/images/straighten.png)**Straighten camera:** click to place your view upright and level in the world.
+![straighten](https://create3000.github.io/titania/images/straighten.png) **Straighten camera:** click to place your view upright and level in the world.
 
-![look at selection](https://create3000.github.io/titania/images/look-at-selection.png)**Look at selected objects:** click to move the camera to a position where all selected objects are visible.
+![look at selection](https://create3000.github.io/titania/images/look-at-selection.png) **Look at selected objects:** click to move the camera to a position where all selected objects are visible.
 
-![look at all](https://create3000.github.io/titania/images/look-at-all.png)**View all:** click to move the camera to a position where all objects are visible.
+![look at all](https://create3000.github.io/titania/images/look-at-all.png) **View all:** click to move the camera to a position where all objects are visible.
 
-![look at](https://create3000.github.io/titania/images/look-at.png)**Look At:** click and then click an object in the scene to go directly to it.
+![look at](https://create3000.github.io/titania/images/look-at.png) **Look At:** click and then click an object in the scene to go directly to it.
 
 **Note:** X3D authors can control the visibility of the dashboard.
 
