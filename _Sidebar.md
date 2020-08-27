@@ -12,5 +12,8 @@ Ease On Out!
   * [Importing 3D Objects and other Media](https://github.com/create3000/titania/wiki/Importing-3D-Objects-and-other-Media)
   * [Imported and Exported Nodes](https://github.com/create3000/titania/wiki/Imported-and-Exported-Nodes)
   * [Cloning Objects](https://github.com/create3000/titania/wiki/Cloning-Objects)
+* Explaining the Editors
   * [Animating Objects](https://github.com/create3000/titania/wiki/Animating-Objects)
   * [Using the Script Editor](https://github.com/create3000/titania/wiki/Using-the-Script-Editor)
+* Advanced Usage
+
