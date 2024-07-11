@@ -1,5 +1,4 @@
-**Titania X3D Editor**\
-Ease On Out!
+**Titania X3D Editor**
 
 * [Installation Instructions](https://github.com/create3000/titania/wiki)
 * [Whats's new](https://github.com/create3000/titania/wiki/What's-new)
